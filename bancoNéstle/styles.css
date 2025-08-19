@@ -1,7 +1,7 @@
-        :root {
-            --primary-color: #4760b1;
-            --secondary-color: #d12739;
-            --background-color: #f3f3f3;
+                                        :root {
+            --primary-color: #ffffff;
+            --secondary-color: #92d9eb;
+            --background-color: hwb(350 2% 68%);
             --text-color: #333;
             --light-gray: #eee;
             --font-family: 'Roboto', sans-serif;
@@ -38,7 +38,7 @@
             background-repeat: no-repeat;
             background-size: cover;
             
-            color: #fff;
+            color: #140a0a;
             text-align: center;
             padding: 4rem 2rem;
             display: flex;
@@ -130,7 +130,7 @@
 
         .submit-btn {
             background-color: var(--secondary-color);
-            color: #fff;
+            color: #000000;
             padding: 1rem;
             border: none;
             border-radius: 4px;
